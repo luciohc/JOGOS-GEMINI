@@ -1,0 +1,6 @@
+{
+  "name": "Associação de Animais: Mamíferos e Anfíbios",
+  "description": "Um jogo educativo e dinâmico para alunos do 5º ano sobre mamíferos, anfíbios, seus habitats, características e curiosidades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
